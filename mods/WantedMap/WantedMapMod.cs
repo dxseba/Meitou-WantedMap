@@ -19,6 +19,7 @@ public sealed class WantedMapMod : IMod
     {
         context.AddSettings(Settings);
         AddTranslations(context);
+        context.AddTranslations("MeitouRussian");
 
         var stopWords = Settings.StopWords.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
             .Select(w => w.ToLowerInvariant()).ToHashSet(StringComparer.Ordinal);

@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Markers on the big map for the targets of wanted posters held by the selected characters."
+msgstr "Маркеры на большой карте для целей разыскиваемых плакатов, удерживаемых выбранными персонажами."
+
+msgid "Posters of the whole squad"
+msgstr "Плакаты всего отряда"
+
+msgid "Look for wanted posters in the inventories of all your characters. Off - only the selected characters (the navigator)."
+msgstr "Ищите разыскиваемые плакаты в списках всех ваших персонажей. Выключено - только выбранные персонажи (навигатор)."
+
+msgid "Names next to markers"
+msgstr "Имена рядом с маркерами"
+
+msgid "The target's name, and dead or imprisoned, next to its marker on the map."
+msgstr "Имя цели, мертвой или заключенной в тюрьму, рядом с ее маркером на карте."
+
+msgid "Mark the home of targets not seen yet"
+msgstr "Отметьте дом целей, которые еще не видны"
+
+msgid "If the target's squad has not appeared in the world yet: a yellow marker on the town or camp where it lives."
+msgstr "Если отряд цели еще не появился в мире: желтый маркер на городке или лагере, где она живет."
+
+msgid "Remember seen and killed targets"
+msgstr "Помнить увиденные и убитые цели"
+
+msgid "Remembers which targets were already in the world and who was killed, where and when. Kept in the save."
+msgstr "Вспомните, какие цели уже были в мире и кто был убит, где и когда. Сохранился в сейфе."
+
+msgid "Show killed targets for, game hours"
+msgstr "Показать убитые цели, игровые часы"
+
+msgid "How many game hours a grey marker stays where a target was killed. 0 - killed targets are not shown."
+msgstr "Сколько часов игры серый маркер остается там, где была убита цель. 0 - убитые цели не показаны."
+
+msgid "Words ignored in names"
+msgstr "Слова, проигнорированные в именах"
+
+msgid "Comma-separated words that do not count when a poster's name is compared with a character's name, such as king or leader. "
+msgstr "Слова, разделенные запятой, которые не учитываются, когда имя плаката сравнивается с именем персонажа, таким как король или лидер. "
+
+msgid "Any language."
+msgstr "Любой язык."
+
+msgid "Poster check, seconds"
+msgstr "Проверка плаката, секунды"
+
+msgid "How often the posters are checked and the markers moved."
+msgstr "Как часто проверяются плакаты и перемещаются маркеры."
+
+msgid "Target search, seconds"
+msgstr "Поиск цели, секунды"
+
+msgid "How often the targets are searched for in the whole world; between searches only the found ones move."
+msgstr "Как часто цели ищут во всем мире; между поисками перемещаются только найденные."
+
+msgid "Detailed log"
+msgstr "Детальный журнал"
+
+msgid "Writes the poster-to-target table and the markers of each world search to the log."
+msgstr "Написывает таблицу «от плаката к цели» и маркеры каждого поиска мира в журнал."
